@@ -1,0 +1,4 @@
+inst/extdata/train.csv
+*.tar.gz
+*.Rhistory
+.Rproj.user

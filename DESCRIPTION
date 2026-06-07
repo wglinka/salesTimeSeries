@@ -1,0 +1,16 @@
+Package: salesTimeSeries
+Type: Package
+Title: Sales Time Series Analysis Package
+Version: 1.0.0
+Author: Student
+Maintainer: Student <student@gmail.com>
+Description: Tools for loading, validating, cleaning, analyzing,
+    visualizing and forecasting sales time series data.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports: dplyr, tidyr, readr, ggplot2, lubridate, zoo, forecast,
+        prophet, magrittr
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
+NeedsCompilation: no
+Packaged: 2026-05-22 15:31:36 UTC; glincio
